@@ -1,0 +1,56 @@
+.add {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 30px;
+
+    border-radius: 16px;
+}
+
+.userInfo p {
+    color: #888;
+    margin: 0;
+    font-size: 14px;
+}
+
+.userInfo h3 {
+    color: #333;
+    margin: 0 0 5px;
+}
+
+.addCont h2 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 2px solid #0057b353;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.addCont {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    background-color: #0057b305;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+
+    padding: 30px;
+    width: 100%;
+    max-width: 650px;
+    box-sizing: border-box;
+
+    border: 1px solid #eeeeee;
+}
+
+.addCont p {
+    color: #3333335e;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 10px 0 2px;
+}
+
+.addCont textarea {
+    resize: vertical;
+    min-height: 120px;
+}
